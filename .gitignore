@@ -1,0 +1,21 @@
+# data (download separately, see DATASETS.md)
+data/
+*.npz
+
+# results you regenerate (keep small example ones if you want them in the repo)
+/results/
+!/results/figures_biomedclip/*.png
+!/results/figures_iu_xray/*.png
+!/results/figures_xrv/*.png
+!/results/fig_coverage.png
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# core (enough for tests, synthetic run, gates, metrics)
+numpy
+pandas
+scipy
+scikit-learn
+networkx
+matplotlib
+pytest
+Pillow
+
+# only for real images (install PyTorch first from https://pytorch.org/get-started/locally/)
+# torch torchvision
+# open_clip_torch transformers     # BiomedCLIP
+# torchxrayvision scikit-image     # optional DenseNet backbone
+# tqdm                             # progress bar
+# openai                           # only for --llm (local OpenAI-compatible server)
